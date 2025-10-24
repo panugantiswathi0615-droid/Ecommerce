@@ -1,0 +1,8 @@
+<div class="products">
+  <div *ngFor="let p of products" class="card">
+    <img [src]="p.image" alt="{{p.name}}" />
+    <h3>{{ p.name }}</h3>
+    <p>₹{{ p.price }}</p>
+    <button (click)="addToCart(p)">Add to Cart</button>
+  </div>
+</div>

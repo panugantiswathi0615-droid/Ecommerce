@@ -1,0 +1,10 @@
+<div class="orders">
+  <h2>📦 Your Orders</h2>
+  <div *ngIf="orders.length === 0">No orders yet.</div>
+  <div *ngFor="let order of orders; let i = index" class="order">
+    <h3>Order #{{ i + 1 }}</h3>
+    <ul>
+      <li *ngFor="let item of order">{{ item.name }} - ₹{{ item.price }}</li>
+    </ul>
+  </div>
+</div>
